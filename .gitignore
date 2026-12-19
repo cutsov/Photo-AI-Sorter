@@ -1,2 +1,27 @@
-.venv
-settings_local.py
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Local settings with personal paths (keep only the *.json templates in git)
+settings_local.json
+folders_local.json
+
+# Photos, if the folders are ever placed inside the project
+Unsorted_Photos/
+Sorted_Photos/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

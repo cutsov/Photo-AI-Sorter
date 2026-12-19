@@ -1,0 +1,8 @@
+{
+  "unsorted_photos_folder": "path/to/your/unsorted/photos/folder",
+  "sorted_photos_folder": "path/to/your/sorted/photos/folder",
+  "model_name": "openai/clip-vit-base-patch32",
+  "move_files": false,
+  "fallback_folder": "Unsorted",
+  "min_confidence": 0.0
+}
