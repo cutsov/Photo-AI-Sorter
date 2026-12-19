@@ -1,4 +1,4 @@
-#!/home/cutsov/CUTSOV-PLACE/Work/python/photo_sorter/.venv/bin/python3
+#!/home/cutsov/CUTSOV-PLACE/Work/python/Photo-AI-Sorter/.venv/bin/python3
 # -*- coding: utf-8 -*-
 import re
 import sys

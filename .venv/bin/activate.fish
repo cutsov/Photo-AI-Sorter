@@ -33,7 +33,7 @@ end
 # Unset irrelevant variables.
 deactivate nondestructive
 
-set -gx VIRTUAL_ENV /home/cutsov/CUTSOV-PLACE/Work/python/photo_sorter/.venv
+set -gx VIRTUAL_ENV /home/cutsov/CUTSOV-PLACE/Work/python/Photo-AI-Sorter/.venv
 
 set -gx _OLD_VIRTUAL_PATH $PATH
 set -gx PATH "$VIRTUAL_ENV/"bin $PATH

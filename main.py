@@ -1,9 +1,11 @@
-import json
-import os
+from pathlib import Path
+from PIL import Image
+import torch
+from transformers import CLIPProcessor, CLIPModel
 
-def load_settings(settings_file):
-    with open(settings_file, 'r') as f:
-        settings = json.load(f)
-    return settings
+# import settings
+from settings_local import unsorted_photos_folder, sorted_photos_folder
 
-print(load_settings('settings.local.json'))
+
+device = "cuda" if torch.cuda.is_available() else "cpu"
+print(f"Device: {device}")
